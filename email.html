@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+    <script>
+        function check(){
+            let pid=document.getElementById('pid').value;
+        if (pid.length >6){
+            alert("password is valid..");
+        }
+        else{
+            alert("password is invalid and must minimum 7 characters long");
+        }
+    }
+    </script>
+<body>
+    password:<input type="password" id="pid" >
+   <input type="button" value="Check" onclick="check()">
+</body>
+</html>

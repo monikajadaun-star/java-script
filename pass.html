@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        function validateEmail(){
+            let eid=document.getElementById('email').value;
+            let count=eid.split("@").length -1;
+            if(count===1){
+                alert("valid email address...");
+            } else {
+                alert("invalid email address...");
+            }
+
+        }
+        </script>
+</head>
+<body>
+    email:<input type="text" id="email" >
+    <br><br>
+    <input type="button" value="check" onclick="validateEmail()">
+</body>
+</html>
